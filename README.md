@@ -57,7 +57,7 @@ udacity_ab_test/
 - Z-statistic: **1.31** (critical value: ±1.96)
 - P-value: **0.19** (significance threshold: 0.05)
 
-The result is not statistically significant. We fail to reject the null hypothesis that the two pages perform equally. The recommendation is to **retain the existing landing page**.
+The result is not statistically significant. We fail to reject the null hypothesis that the two pages perform equally. The recommendation is to **retain the existing landing page**. Doing additional qualitative or exploratory work to identify which landing page features actually drive conversion would be the appropriate next step. Approaches could include user interviews, heatmap analysis, or session recordings — each of which would inform a more targeted follow-up experiment.
 
 ---
 
